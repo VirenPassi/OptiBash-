@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+wsl_env/
+.optibash_work/
+.optibash_eval_work/
+.optibash_kfold_work/
+.optibash_oracle_work/
+*.exe
+*.o
+*.out
